@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chercheuse en biologie marine</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .card-icon {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 15px;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .card-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .mini-image {
+            width: 130px;
+            height: 95px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+            margin: 0 auto 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            BIO<span>MARINE</span>
+        </a>
+
+        <nav>
+            <a href="index.html" class="active">Accueil</a>
+            <a href="presentation.html">Présentation</a>
+            <a href="formation.html">Formation</a>
+            <a href="regards.html">Regards sur le métier</a>
+            <a href="exploration.html">Exploration</a>
+        </nav>
+
+    </header>
+
+    <!-- BULLES ANIMÉES -->
+
+    <div class="bubbles">
+        <span class="bubble bubble-1"></span>
+        <span class="bubble bubble-2"></span>
+        <span class="bubble bubble-3"></span>
+        <span class="bubble bubble-4"></span>
+        <span class="bubble bubble-5"></span>
+        <span class="bubble bubble-6"></span>
+    </div>
+
+    <!-- PAGE D'ACCUEIL -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-title">
+                    À LA DÉCOUVERTE D'UN MÉTIER
+                </p>
+
+                <h1>
+                    CHERCHEUSE
+                    <span>EN BIOLOGIE MARINE</span>
+                </h1>
+
+                <p class="subtitle">
+                    Explorer • Comprendre • Protéger
+                </p>
+
+                <p class="intro">
+                    Plongez au cœur d'un métier scientifique consacré
+                    à l'étude des océans, des espèces marines et des
+                    écosystèmes qui les entourent.
+                </p>
+
+                <div class="buttons">
+
+                    <a href="presentation.html" class="main-button">
+                        Découvrir le métier
+                        <span>→</span>
+                    </a>
+
+                    <button class="info-button" onclick="openInfo()">
+                        En savoir plus
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="light-effect"></div>
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+
+        </section>
+
+        <!-- FENÊTRE D'INFORMATION -->
+
+        <div id="infoBox" class="info-box">
+
+            <button class="close-button" onclick="closeInfo()">×</button>
+
+            <div class="info-content">
+
+                <p class="small-title">LE SAVIEZ-VOUS ?</p>
+
+                <h2>Un métier au cœur des océans</h2>
+
+                <p>
+                    La chercheuse en biologie marine étudie les êtres
+                    vivants présents dans les mers et les océans.
+                    Elle cherche notamment à comprendre leur
+                    fonctionnement, leur comportement et leurs
+                    relations avec leur environnement.
+                </p>
+
+                <p>
+                    Son travail peut se dérouler en laboratoire,
+                    sur le terrain ou à bord de bateaux scientifiques.
+                    Elle analyse des données, réalise des expériences
+                    et participe à des projets de recherche.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- PRÉSENTATION -->
+
+        <section class="discover">
+
+            <div class="section-container">
+
+                <div class="section-text">
+
+                    <p class="small-title">PLONGEZ DANS SON UNIVERS</p>
+
+                    <h2>Comprendre les océans</h2>
+
+                    <p>
+                        Les océans abritent une incroyable diversité
+                        d'organismes vivants. Poissons, coraux, algues,
+                        crustacés, mammifères marins et minuscules
+                        organismes constituent des écosystèmes
+                        complexes et fascinants.
+                    </p>
+
+                    <p>
+                        La chercheuse en biologie marine cherche à
+                        mieux comprendre ces organismes et les
+                        relations qu'ils entretiennent avec leur
+                        environnement.
+                    </p>
+
+                    <p>
+                        Ses recherches peuvent également permettre
+                        de mieux comprendre les effets de la pollution,
+                        du changement climatique ou de certaines
+                        activités humaines sur les milieux marins.
+                    </p>
+
+                    <button class="read-more" onclick="showMore()">
+                        En savoir plus +
+                    </button>
+
+                    <div id="moreText" class="more-text">
+
+                        <p>
+                            Le travail scientifique demande de la
+                            curiosité, de la patience et beaucoup de
+                            rigueur. Une chercheuse peut passer une
+                            partie de son temps sur le terrain puis
+                            retourner au laboratoire pour analyser
+                            les échantillons et les résultats obtenus.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="ocean-card">
+
+                    <div class="ocean-card-content">
+
+                        <img
+                            src="https://images.pexels.com/photos/18229779/pexels-photo-18229779.jpeg?cs=srgb&dl=pexels-francesco-ungaro-18229779.jpg&fm=jpg"
+                            alt="Paysage sous-marin"
+                            class="mini-image">
+
+                        <h3>UN MONDE À EXPLORER</h3>
+
+                        <p>
+                            Des profondeurs de l'océan aux laboratoires
+                            scientifiques, chaque recherche permet
+                            d'en apprendre davantage sur le monde marin.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 4 CARTES INTERACTIVES -->
+
+        <section class="explore">
+
+            <div class="section-container">
+
+                <div class="center-title">
+
+                    <p class="small-title">
+                        LES GRANDES DIMENSIONS DU MÉTIER
+                    </p>
+
+                    <h2>Explorer • Chercher • Comprendre</h2>
+
+                    <p>
+                        Cliquez sur une carte pour découvrir
+                        une facette du métier.
+                    </p>
+
+                </div>
+
+                <div class="cards">
+
+                    <!-- CARTE 1 -->
+
+                    <div class="marine-card"
+                         onclick="openCard('research')">
+
+                        <div class="card-icon">
+
+                            <img
+                                src="https://www.ogs.it/sites/default/files/2022-03/OGSLAB171%20%281%29.jpg"
+                                alt="Recherche scientifique">
+
+                        </div>
+
+                        <h3>RECHERCHER</h3>
+                        <p>Étudier et analyser.</p>
+                        <span class="plus">+</span>
+
+                    </div>
+
+                    <!-- CARTE 2 -->
+
+                    <div class="marine-card"
+                         onclick="openCard('explore')">
+
+                        <div class="card-icon">
+
+                            <img
+                                src="https://static.nationalgeographic.fr/files/styles/image_3200/public/01-whales-carbon.jpg?h=1067&w=1600"
+                                alt="Baleine dans l'océan">
+
+                        </div>
+
+                        <h3>EXPLORER</h3>
+                        <p>Découvrir les milieux marins.</p>
+                        <span class="plus">+</span>
+
+                    </div>
+
+                    <!-- CARTE 3 -->
+
+                    <div class="marine-card"
+                         onclick="openCard('observe')">
+
+                        <div class="card-icon">
+
+                            <img
+                                src="https://images.pexels.com/photos/8887776/pexels-photo-8887776.jpeg?cs=srgb&dl=pexels-andromeda99-8887776.jpg&fm=jpg"
+                                alt="Poissons tropicaux">
+
+                        </div>
+
+                        <h3>OBSERVER</h3>
+                        <p>Comprendre les espèces.</p>
+                        <span class="plus">+</span>
+
+                    </div>
+
+                    <!-- CARTE 4 -->
+
+                    <div class="marine-card"
+                         onclick="openCard('protect')">
+
+                        <div class="card-icon">
+
+                            <img
+                                src="https://images.pexels.com/photos/847393/pexels-photo-847393.jpeg"
+                                alt="Récif corallien coloré">
+
+                        </div>
+
+                        <h3>PROTÉGER</h3>
+                        <p>Préserver les océans.</p>
+                        <span class="plus">+</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- POP-UP DES CARTES -->
+
+        <div id="cardPopup" class="popup">
+
+            <div class="popup-content">
+
+                <button class="close-button" onclick="closeCard()">
+                    ×
+                </button>
+
+                <div id="popupText"></div>
+
+            </div>
+
+        </div>
+
+        <!-- FIN DE PAGE -->
+
+        <section class="final-section">
+
+            <div class="final-content">
+
+                <p class="small-title">PRÊTE À PLONGER ?</p>
+
+                <h2>Découvrez la suite</h2>
+
+                <p>
+                    Découvrez maintenant les missions, le quotidien
+                    et l'environnement professionnel d'une chercheuse
+                    en biologie marine.
+                </p>
+
+                <a href="presentation.html" class="main-button">
+                    Commencer la découverte
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+
+    <footer>
+
+        <p>© 2026 — Chercheuse en biologie marine</p>
+        <p>Explorer • Comprendre • Protéger</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
